@@ -34,7 +34,7 @@ export default function CashierIsland() {
   // load seats (cache-first) when studio changes or on mount
   useEffect(() => {
     initStoresFromStorage();
-
+    setSelected([])
     let cancelled = false;
     async function loadSeats() {
       setError(null);
@@ -139,7 +139,7 @@ export default function CashierIsland() {
   }
 
   return (
-    <div className="max-w-3xl">
+    <div className="w-full">
       <h2 className="text-2xl font-semibold mb-4">Cashier — Offline Booking</h2>
 
       <div className="grid grid-cols-1 md:grid-cols-3 gap-4 mb-4">
@@ -170,10 +170,10 @@ export default function CashierIsland() {
 
       <div className="flex gap-3 items-center">
         <button onClick={handleCreateOffline} disabled={loading} className="px-4 py-2 bg-indigo-600 text-white rounded disabled:opacity-60">
-          {loading ? 'Processing...' : `Create Offline Booking (${selected.length})`}
+          {loading ? 'Processing...' : `Buat Booking Offline (${selected.length})`}
         </button>
 
-        <button onClick={() => { setSelected([]); }} className="px-3 py-2 border rounded">Clear selection</button>
+        <button onClick={() => { setSelected([]); }} className="px-3 py-2 border rounded">Kosongkan Pilihan</button>
       </div>
 
       <div className="mt-6">

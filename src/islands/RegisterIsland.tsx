@@ -102,12 +102,12 @@ export default function RegisterIsland() {
                 </svg>
               </span>
 
-              <h2 className="text-base-content text-xl font-bold">FlyonUI</h2>
+              <h2 className="text-base-content text-xl font-bold">Cinema By-U</h2>
             </a>
           </div>
           <div>
-            <h3 className="text-base-content mb-1.5 text-2xl font-semibold">Sign Up</h3>
-            <p className="text-base-content/80">Ship Faster and Focus on Growth.</p>
+            <h3 className="text-base-content mb-1.5 text-2xl font-semibold">Daftar</h3>
+            <p className="text-base-content/80">Daftar akun Cinema By-U untuk memulai.</p>
           </div>
           <div className="space-y-4">
             <form onSubmit={submit} className="mb-4 space-y-4" action="index.html" method="GET">

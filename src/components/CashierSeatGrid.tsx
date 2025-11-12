@@ -1,6 +1,7 @@
 import { useStore } from '@nanostores/react';
 import { seatsStore } from '../lib/stores';
 import type { Seat } from '../lib/types';
+import { sortBy } from 'underscore';
 
 interface Props {
   studioId: number;
@@ -25,11 +26,11 @@ export default function CashierSeatGrid({ studioId, selected, onToggle, maxSelec
     onToggle(s.id);
   }
 
-  // Render simple rows — seats array doesn't guarantee order so just grid
+  const sortedSeats = sortBy(seats, 'id');
   return (
     <div>
       <div className="grid grid-cols-5 gap-3">
-        {seats.map((s) => {
+        {sortedSeats.map((s) => {
           const disabled = !s.is_available;
           const isSel = selected.includes(s.id);
           const btnClass = disabled
@@ -52,7 +53,7 @@ export default function CashierSeatGrid({ studioId, selected, onToggle, maxSelec
       </div>
 
       <div className="mt-2 text-sm text-gray-600">
-        Selected: {selected.length > 0 ? selected.join(', ') : '—'}
+        Kursi yang dipilih: {selected.length > 0 ? selected.join(', ') : '—'}
       </div>
     </div>
   );

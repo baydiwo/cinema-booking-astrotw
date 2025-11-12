@@ -25,7 +25,7 @@ export default function Header() {
                     CB
                   </div>
                   <div>
-                    <div className="text-lg font-semibold">CinemaBox</div>
+                    <div className="text-lg font-semibold">Cinema By-U</div>
                     <div className="text-xs text-gray-500">Simple booking</div>
                   </div>
                 </a>
