@@ -1,16 +1,31 @@
 ---
-
+import Header from "../components/Header"
+import Hero from "../components/Hero"
+import StudiosIsland from "../islands/StudiosIsland"
+import "../styles/global.css"
 ---
 
-<html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<meta name="viewport" content="width=device-width" />
-		<meta name="generator" content={Astro.generator} />
-		<title>Astro</title>
-	</head>
-	<body>
-		<h1>Astro</h1>
-	</body>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>CinemaBox — Home</title>
+  </head>
+  <body class="bg-gray-50 min-h-screen">
+    <Header client:load />
+
+    <section class="max-w-5xl mx-auto p-6">
+      <Hero />
+    </section>
+    <section class="bg-gray-100">
+      <div class="max-w-5xl mx-auto p-6">
+        <div class="mb-4 flex items-center justify-between">
+          <h2 class="text-2xl font-semibold">Studios</h2>
+          <a href="/cashier" class="text-sm px-3 py-2 border rounded">Kasir</a>
+        </div>
+
+        <StudiosIsland client:load />
+      </div>
+    </section>
+  </body>
 </html>

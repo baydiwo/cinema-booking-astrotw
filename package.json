@@ -9,6 +9,21 @@
     "astro": "astro"
   },
   "dependencies": {
-    "astro": "^5.15.5"
+    "@astrojs/react": "^4.4.2",
+    "@nanostores/react": "^1.0.0",
+    "@types/react": "^19.2.2",
+    "@types/react-dom": "^19.2.2",
+    "astro": "^5.15.5",
+    "flyonui": "^2.4.1",
+    "nanostores": "^1.0.1",
+    "qrcode": "^1.5.1",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "underscore": "^1.13.7"
+  },
+  "devDependencies": {
+    "@iconify-json/tabler": "^1.2.23",
+    "@iconify/tailwind4": "^1.1.0",
+    "@types/underscore": "^1.13.0"
   }
 }

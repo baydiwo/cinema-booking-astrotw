@@ -1,0 +1,20 @@
+---
+import BookingIsland from "../../islands/BookingIsland.jsx"
+import Layout from "../../layouts/Layout.astro"
+import type { Studio } from "../../lib/types"
+
+export async function getStaticPaths() {
+  const response = await fetch(
+    `${import.meta.env.PUBLIC_API_BASE}/api/cinema/studios`
+  )
+  const data = await response.json()
+  return data.map((studio: Studio) => ({ params: { id: studio.id } }))
+}
+
+const { id } = Astro.params
+---
+
+<Layout>
+  <pre class="font-black text-black"></pre>
+  <BookingIsland studioId={id} client:load />
+</Layout>
